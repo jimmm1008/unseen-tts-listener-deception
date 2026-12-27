@@ -7,7 +7,7 @@ for x, w, l in ((20, 230, ['35,532 rounds', 'listening game']), (300, 270, ['19,
 s += A((250, 69), (298, 69)) + A((570, 69), (618, 69))
 s += T(20, 138, '(b) Two ways to split the generators into ten folds', 16, 700, BLUE)
 s += f'<rect x="630" y="125" width="26" height="16" fill="{TR}"/>' + T(664, 138, 'training', 14.5) + f'<rect x="752" y="125" width="26" height="16" fill="{TE}"/><path d="M752 141l16 -16M762 141l16 -16" stroke="#7a2f0c" stroke-width="1.5"/>' + T(786, 138, 'test', 14.5)
-for x0, ten, o, d in ((20, 'By generator name (Test 1)', {(0, 3), (1, 1), (2, 4)}, 'Relatives may stay in training (72% of test rounds)'), (470, 'By family (Tests 2 and 3)', {(1, j) for j in range(5)}, 'No relative of a test generator is in training')):
+for x0, ten, o, d in ((20, 'By generator name (Test 1)', {(0, 3), (1, 1), (2, 4)}, 'Relatives may stay in training (72% of test rounds)'), (470, 'By family (Tests 2 and 3)', {(1, j) for j in range(5)}, 'No generator from the same assigned family in training')):
     s += f'<rect x="{x0}" y="154" width="430" height="196" rx="5" fill="#fff" stroke="#9aa5b1" stroke-width="1.5"/>' + T(x0+215, 180, ten, 16, 700, a='middle')
     for i in range(3):
         y = 194 + i*40; s += T(x0+16, y+21, 'Family ' + 'ABC'[i], 14.5)
