@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Predicting Which AI-Generated Voices Deceive Human Listeners from Audio and Transcripts across Unseen Speech Generators"
+type: software
+authors:
+  - family-names: "Hoàng"
+    given-names: "Đức Trung"
+    affiliation: "University of Economics Ho Chi Minh City"
+  - family-names: "Nguyễn"
+    given-names: "Thanh Hào"
+    affiliation: "University of Economics Ho Chi Minh City"
+license: MIT
+repository-code: "https://github.com/jimmm1008/unseen-tts-listener-deception"

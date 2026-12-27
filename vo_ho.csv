@@ -1,0 +1,101 @@
+attack_id,ho,ly_do
+optispeech,ljspeech,p04 gom theo giong LJSpeech; chua kiem chung ban da dung
+tts_models_en_ljspeech_fast_pitch,ljspeech,ten ghi ljspeech: cung bo giong hoc
+tts_models_en_ljspeech_glow-tts,ljspeech,ten ghi ljspeech: cung bo giong hoc
+tts_models_en_ljspeech_neural_hmm,ljspeech,ten ghi ljspeech: cung bo giong hoc
+tts_models_en_ljspeech_overflow,ljspeech,ten ghi ljspeech: cung bo giong hoc
+tts_models_en_ljspeech_speedy-speech,ljspeech,ten ghi ljspeech: cung bo giong hoc
+tts_models_en_ljspeech_tacotron2-DCA,ljspeech,ten ghi ljspeech: cung bo giong hoc
+tts_models_en_ljspeech_tacotron2-DDC,ljspeech,ten ghi ljspeech: cung bo giong hoc
+tts_models_en_ljspeech_tacotron2-DDC_ph,ljspeech,ten ghi ljspeech: cung bo giong hoc
+tts_models_en_ljspeech_vits,ljspeech,ten ghi ljspeech: cung bo giong hoc
+tts_models_en_ljspeech_vits--neon,ljspeech,ten ghi ljspeech: cung bo giong hoc
+MatchaTTS,ljspeech,MO HO: tai lieu co ban LJSpeech va co the co ban giong khac; gop cho chat
+tts_models_en_blizzard2013_capacitron-t2-c50,tacotron-khac,p04: kien truc Tacotron nhung giong khac
+tts_models_en_ek1_tacotron2,tacotron-khac,p04: kien truc Tacotron nhung giong khac
+tts_models_en_sam_tacotron-DDC,tacotron-khac,p04: kien truc Tacotron nhung giong khac
+suno_bark,bark,cung mo hinh Bark
+suno_bark-small,bark,ban nho cua Bark
+tts_models_multilingual_multi-dataset_bark,bark,Bark chay qua kho Coqui
+tts_models_multilingual_multi-dataset_xtts_v1.1,xtts,cung dong XTTS
+tts_models_multilingual_multi-dataset_xtts_v2,xtts,cung dong XTTS
+vixTTS,xtts,p04: ban tinh chinh tu XTTS; chua kiem chung
+Llasa-1B,llasa,cung dong Llasa
+Llasa-1B-Multilingual,llasa,cung dong Llasa
+Llasa-3B,llasa,cung dong Llasa
+Llasa-8B,llasa,cung dong Llasa
+parler_tts_large_v1,parler,cung dong Parler
+parler_tts_mini_v0.1,parler,cung dong Parler
+parler_tts_mini_v1,parler,cung dong Parler
+Chatterbox,resemble,cung hang Resemble
+Chatterbox-Turbo,resemble,cung hang Resemble
+"Resemble.ai (April 12th, 2025)",resemble,cung hang Resemble
+FishTTS,fish,cung dong Fish
+Openaudio-S1-Mini,fish,p04 gom vao dong Fish; chua kiem chung
+orpheus-tts-0.1-finetune,orpheus,goc cua ho
+Veena,orpheus,p04 gom; chua kiem chung
+Maya1 TTS,orpheus,p04 gom; chua kiem chung
+Kani-TTS-370M,orpheus,MO HO: trang mo hinh ghi nen LFM2 va NanoCodec; giu gop theo p04 cho chat
+e2-tts,f5-e2,p04 gom; chua kiem chung
+f5-tts,f5-e2,p04 gom; chua kiem chung
+Microsoft VibeVoice 1.5B,vibevoice,cung dong VibeVoice
+Microsoft VibeVoice Large,vibevoice,cung dong VibeVoice
+KugelAudio,vibevoice,kho kugelaudio-open ghi mo hinh goc la VibeVoice
+Nari Dia-1.6B,dia,cung dong Dia
+Nari Dia2,dia,cung dong Dia
+MeloTTS,melo-openvoice,p04 gom; chua kiem chung
+OpenVoiceV2,melo-openvoice,p04 gom; khong thay thu muc trong MLAAD fake/en nen V2 khong co
+Qwen2.5-Omni,qwen,cung hang Qwen; gop cho chat
+Qwen3-TTS-12Hz-0.6B-Base,qwen,cung dong Qwen3-TTS
+Qwen3-TTS-12Hz-1.7B-Base,qwen,cung dong Qwen3-TTS
+Soprano11,soprano,cung dong Soprano
+SopranoTTS,soprano,cung dong Soprano
+Index-TTS-1.5,index,cung dong IndexTTS
+Index-TTS-2.0,index,cung dong IndexTTS
+VoxCPM-0.5B,voxcpm,cung dong VoxCPM
+VoxCPM-1.5,voxcpm,cung dong VoxCPM
+minimax_speech-02-turbo,minimax,cung hang MiniMax
+minimax_speech-2.6-hd,minimax,cung hang MiniMax
+NeuTTS-Air,neutts,cung dong NeuTTS
+NeuTTS-Nano,neutts,cung dong NeuTTS
+MOSS-TTS-1.7B,moss,cung dong MOSS-TTS
+MOSS-TTS-8B,moss,cung dong MOSS-TTS
+Kitten-TTS-Nano-0.1,kitten,cung dong Kitten
+Kitten-TTS-Nano-0.2,kitten,cung dong Kitten
+Spark-TTS-0.5B,spark,goc cua ho
+MiraTTS,spark,p05 them: nguon thu cap ghi la ban tinh chinh Spark-TTS
+ZipVoice,zipvoice,goc cua ho
+LuxTTS,zipvoice,MO HO: p05 gop theo hieu biet chung; chua kiem chung
+sesame_csm,csm,goc cua ho
+Marvis-TTS,csm,MO HO: p05 gop theo hieu biet chung; chua kiem chung
+Kyutai-TTS,kyutai,cung hang Kyutai
+PocketTTS,kyutai,MO HO: p05 gop theo hieu biet chung la cung hang; chua kiem chung
+tts_models_en_multi-dataset_tortoise-v2,tortoise,mot minh
+tts_models_en_jenny_jenny,jenny,mot minh
+facebook_mms-tts-eng,mms,mot minh
+microsoft_speecht5_tts,speecht5,mot minh
+griffin_lim,griffin_lim,mot minh; dung lai song am chu khong phai doc chu; co ban bo rieng
+RVC,rvc,mot minh; doi giong
+kokoro,kokoro,mot minh
+WhisperSpeech,whisperspeech,mot minh
+Metavoice-1B,metavoice,mot minh
+MegaTTS3,megatts3,mot minh
+Mars5,mars5,mot minh
+Indri-TTS-0.1,indri,mot minh; trang ban 124M ghi nen GPT-2
+OuteTTS,outetts,mot minh
+ChatTTS,chattts,mot minh
+Edge-TTS,edge,mot minh
+Higgs-Audio-V2,higgs,mot minh
+Cartesia.ai (Sonic-3),cartesia,mot minh
+GLM-TTS,glm,mot minh
+LFM2.5-Audio,lfm,mot minh; chung nen LFM2 voi Kani nhung chung nen ngon ngu khong phai tieu chi gom
+Voxtream,voxtream,mot minh
+Ringg Squirrel TTS v1.0,ringg,mot minh; chua tim thay mo hinh goc
+zonosTTS-v0.1,zonos,mot minh
+Supertonic,supertonic,mot minh
+Step-Audio-EditX,step,mot minh
+MiniCPM-o-2.6,minicpm,mot minh
+SoulX-Podcast,soulx,mot minh
+OpenAI TTS-1 HD,openai,mot minh
+FireRedTTS-2.0,firered,mot minh
+DeepGram,deepgram,mot minh

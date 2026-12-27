@@ -1,0 +1,9 @@
+*.npz
+*.wav
+*.flac
+*.mp3
+data.csv
+diem_doan*.csv
+dd_*
+.env
+__pycache__/
