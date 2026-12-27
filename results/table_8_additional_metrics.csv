@@ -1,5 +1,5 @@
 ﻿Model,AUC,Average precision (base rate 0.293),Brier,Log loss,Precision at 20%,Recall at 20%
-Base rate of training folds (post hoc),0.500 within folds,–,0.208,0.606,–,–
+"Base rate of training folds (planned, computed later)",0.446 pooled; 0.500 within folds,–,0.208,0.606,–,–
 "History, transcript, duration",0.566,0.335,0.206,0.603,0.352,0.240
 + WavLM (Test 2),0.627,0.389,0.200,0.586,0.419,0.286
 "History, transcript, duration, MOS, detector",0.573,0.345,0.205,0.600,0.363,0.248
