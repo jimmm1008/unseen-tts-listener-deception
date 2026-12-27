@@ -83,6 +83,7 @@ Aggregate result files:
 - `results/table_8_additional_metrics.csv`: Additional metrics, split by family
 - `results/table_9_ablation.csv`: Ablation, model variants, and restricted samples, split by family
 - `results/table_10_generator_level.csv`: Between-generator, within-generator, and sentence analyses
+- `results/additional_tests.csv`: Reserved clips and other ways of averaging (Sections 4.3 and 4.5)
 
 Post hoc analyses and the script for each:
 
