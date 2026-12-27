@@ -491,7 +491,7 @@ With continuous scores from W2V2-AASIST, the rank correlation across 53 generato
 - The training data of the original detector are only partly documented.
 - The MLAAD revision used by Test 1 was inferred, not recorded.
 - The 3,004 reserved clips come from the same study, the same generators, and largely the same listeners, so the test on them is not independent confirmation. It did not include the Test 3 comparison.
-- The planned listening review of 40 clips by the authors has not been completed.
+- The authors listened to the 40 planned clips jointly, not independently, so agreement between them cannot be reported.
 - No independent external dataset has been evaluated.
 
 The conclusions apply to the tested models, data and evaluation procedure. They do not establish that audio features cause listeners to make particular decisions.

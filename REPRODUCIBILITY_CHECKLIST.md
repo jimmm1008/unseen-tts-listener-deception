@@ -106,8 +106,8 @@ The plan and the log are kept by the authors and are not part of this repository
 | Within-generator and between-generator results reported | Yes | Log, W1–W3 and P4. The within-generator evidence is sensitive to split choice. |
 | Human and original detector association reported | Yes | Plan §13 and Log, RQ2(a), which is RQ3 of the paper. The association was known before the full plan. |
 | Human and open detector association reported | Yes | Correlation 0.39 [0.09, 0.71] by family. The score direction was not verified. |
-| Planned supplementary analyses completed | Partly | Paper, Sections 4.4 and 4.5, and Table S1. The listening review is open. |
-| Blinded listening error analysis completed | No | Not done. Automatic measurements were reported instead and labeled post hoc. |
+| Planned supplementary analyses completed | Partly | Paper, Sections 4.4 and 4.5, and Table S1. The listening review was done jointly, not independently. |
+| Blinded listening error analysis completed | Partly | The authors listened to 40 clips together, without scores or group labels. The plan required independent listening. Section 4.6 and Section S3. |
 
 ## 6. Independent checks
 
@@ -180,6 +180,6 @@ The evidence is stronger for differences between generators than for differences
 
 The family-level gain was repeated in a planned one-time test on 3,004 reserved clips from the same study. This is not independent confirmation.
 
-**Still open:** the listening review of 40 clips and evaluation on an external dataset.
+**Still open:** evaluation on an external dataset.
 
 Full reproduction requires private inputs to be recreated from the original sources. It has not been tested end to end from this repository.
