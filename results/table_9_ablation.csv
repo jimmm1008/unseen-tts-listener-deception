@@ -1,0 +1,10 @@
+﻿Variant,Without audio,With audio,Δ [95% interval]
+Full setting (Test 2),0.566,0.627,"0.061 [0.036, 0.089]"
+No listener history,0.497,0.602,"0.106 [0.071, 0.149]"
+No transcript,0.568,0.630,"0.062 [0.036, 0.091]"
+32 audio dimensions,0.566,0.611,"0.046 [0.021, 0.071]"
+64 audio dimensions,0.566,0.622,"0.056 [0.033, 0.084]"
+Gradient boosting,0.577,0.612,"0.036 [0.014, 0.061]"
+Simple features instead of WavLM,0.566,0.571,"0.006 [−0.011, 0.022]"
+Listeners also held out,0.566,0.624,"0.058 [0.033, 0.086]"
+"First three rounds only, retrained",0.573,0.587,"0.014 [−0.029, 0.062]"

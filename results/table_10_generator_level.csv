@@ -1,0 +1,9 @@
+﻿Analysis,Result [95% interval],Resampling unit
+"Spearman correlation, 53 generators, with audio","0.63 [0.43, 0.79]",Generator
+"Same, resampled by family","0.63 [0.41, 0.86]",Family
+"Same, baseline without audio",−0.29,–
+Gain with audio averaged by generator (interval post hoc),"0.048 [0.020, 0.076]",Family and listener
+Gain not retained after this averaging (post hoc),"0.013 [−0.0009, 0.031]",Family and listener
+"Within-generator AUC, 52 generators","0.578 to 0.596; Δ 0.018 [0.0009, 0.039]",Family and listener
+"Same sentence, different generators, 947 pairs","0.585 [0.545, 0.623]",Sentence
+Gain beyond a stronger text model,"0.065 [0.042, 0.094]",Family and listener
